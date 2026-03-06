@@ -1,0 +1,80 @@
+rm: cannot remove 'all_divs.txt': No such file or directory
+Successfully removed taxon '201'.
+Successfully removed taxon '201'.
+Successfully removed taxon '201'.
+Successfully removed taxon '201'.
+/var/lib/slurmd/job64248985/slurm_script: line 12: cd: 5: No such file or directory
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/remove_taxon_from_fasta.py", line 54, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/remove_taxon_from_fasta.py", line 37, in main
+    with open(args.input_fasta, "r") as infile, open(args.output_fasta, "w") as outfile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'output_5_200_10_5_all_aln.fasta'
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/divergence.py", line 7, in <module>
+    FastaFile = open(file, 'r')
+                ^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '5/aln.fa'
+/var/lib/slurmd/job64248985/slurm_script: line 12: cd: 6: No such file or directory
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/remove_taxon_from_fasta.py", line 54, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/remove_taxon_from_fasta.py", line 37, in main
+    with open(args.input_fasta, "r") as infile, open(args.output_fasta, "w") as outfile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'output_5_200_10_6_all_aln.fasta'
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/divergence.py", line 7, in <module>
+    FastaFile = open(file, 'r')
+                ^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '6/aln.fa'
+/var/lib/slurmd/job64248985/slurm_script: line 12: cd: 7: No such file or directory
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/remove_taxon_from_fasta.py", line 54, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/remove_taxon_from_fasta.py", line 37, in main
+    with open(args.input_fasta, "r") as infile, open(args.output_fasta, "w") as outfile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'output_5_200_10_7_all_aln.fasta'
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/divergence.py", line 7, in <module>
+    FastaFile = open(file, 'r')
+                ^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '7/aln.fa'
+/var/lib/slurmd/job64248985/slurm_script: line 12: cd: 8: No such file or directory
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/remove_taxon_from_fasta.py", line 54, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/remove_taxon_from_fasta.py", line 37, in main
+    with open(args.input_fasta, "r") as infile, open(args.output_fasta, "w") as outfile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'output_5_200_10_8_all_aln.fasta'
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/divergence.py", line 7, in <module>
+    FastaFile = open(file, 'r')
+                ^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '8/aln.fa'
+/var/lib/slurmd/job64248985/slurm_script: line 12: cd: 9: No such file or directory
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/remove_taxon_from_fasta.py", line 54, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/remove_taxon_from_fasta.py", line 37, in main
+    with open(args.input_fasta, "r") as infile, open(args.output_fasta, "w") as outfile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'output_5_200_10_9_all_aln.fasta'
+/var/lib/slurmd/job64248985/slurm_script: line 18: all_divs.txt: Read-only file system
+/var/lib/slurmd/job64248985/slurm_script: line 12: cd: 10: No such file or directory
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/remove_taxon_from_fasta.py", line 54, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/remove_taxon_from_fasta.py", line 37, in main
+    with open(args.input_fasta, "r") as infile, open(args.output_fasta, "w") as outfile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'output_5_200_10_10_all_aln.fasta'
+/var/lib/slurmd/job64248985/slurm_script: line 18: all_divs.txt: Permission denied
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/avg_discord.py", line 13, in <module>
+    with open(fname, "r") as f:
+         ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'all_divs.txt'

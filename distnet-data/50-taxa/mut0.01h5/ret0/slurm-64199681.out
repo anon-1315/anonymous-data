@@ -1,0 +1,803 @@
+/var/lib/slurmd/job64199681/slurm_script: line 57: 1785976 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/remove_taxon_from_fasta.py output_${h}_${num_taxa}_${r}_${rep}_all_aln.fasta $((num_taxa + 1)) aln.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 1785980 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/fasta_phylip.py aln.fa aln.phy
+
+WARNING: The number of threads is currently set to 0
+You can specify the number of threads to run via -T numberOfThreads
+NumberOfThreads must be set to an integer value greater than 1
+
+RAxML, will now set the number of threads automatically to 2 !
+
+
+RAxML can't, parse the alignment file as phylip file 
+it will now try to parse it as FASTA file
+
+IMPORTANT WARNING: Alignment column 1230 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12723 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12724 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12725 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12726 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12727 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12728 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12729 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12730 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12731 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12732 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12733 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12734 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12735 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12736 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12737 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12738 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12739 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12740 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12741 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12742 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12743 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12744 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12745 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12746 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12747 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12748 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12749 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12750 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12751 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12752 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12753 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12754 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12755 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12756 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12757 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12758 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12759 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12760 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12761 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12762 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12763 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12764 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12765 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12766 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12767 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12768 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12769 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18664 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18665 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18666 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18667 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18668 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18669 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18674 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18675 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18676 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18677 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18678 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18679 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18680 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18681 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18682 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23840 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23841 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23842 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23843 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23844 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23845 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23846 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23847 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23848 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23849 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23850 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23851 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23852 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23853 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23854 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23855 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23856 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23857 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23858 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23859 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23860 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23861 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23862 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23863 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23864 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23865 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23866 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28801 contains only undetermined values which will be treated as missing data
+
+IMPORTANT WARNING
+Found 91 columns that contain only undetermined values which will be treated as missing data.
+Normally these columns should be excluded from the analysis.
+
+An alignment file with undetermined columns removed has already
+been printed to file aln.fa.reduced
+
+
+Using BFGS method to optimize GTR rate parameters, to disable this specify "--no-bfgs" 
+
+
+Alignment has 91 completely undetermined sites that will be automatically removed from the input data
+
+
+This is the RAxML Master Pthread
+
+This is RAxML Worker Pthread Number: 1
+
+
+This is RAxML version 8.2.12 released by Alexandros Stamatakis on May 2018.
+
+With greatly appreciated code contributions by:
+Andre Aberer      (HITS)
+Simon Berger      (HITS)
+Alexey Kozlov     (HITS)
+Kassian Kobert    (HITS)
+David Dao         (KIT and HITS)
+Sarah Lutteropp   (KIT and HITS)
+Nick Pattengale   (Sandia)
+Wayne Pfeiffer    (SDSC)
+Akifumi S. Tanabe (NRIFS)
+Charlie Taylor    (UF)
+
+
+Alignment has 4888 distinct alignment patterns
+
+Proportion of gaps and completely undetermined characters in this alignment: 1.82%
+
+RAxML rapid hill-climbing mode
+
+Using 1 distinct models/data partitions with joint branch length optimization
+
+
+Executing 1 inferences on the original alignment using 1 distinct randomized MP trees
+
+All free model parameters will be estimated by RAxML
+GAMMA model of rate heterogeneity, ML estimate of alpha-parameter
+
+GAMMA Model parameters will be estimated up to an accuracy of 0.1000000000 Log Likelihood units
+
+Partition: 0
+Alignment Patterns: 4888
+Name: No Name Provided
+DataType: DNA
+Substitution Matrix: GTR
+
+
+
+
+RAxML was called as follows:
+
+raxmlHPC -s aln.fa -n ref_rax -p 88 -m GTRGAMMA 
+
+
+Partition: 0 with name: No Name Provided
+Base frequencies: 0.296 0.193 0.201 0.309 
+
+Inference[0]: Time 6242.871918 GAMMA-based likelihood -156575.646930, best rearrangement setting 5
+
+
+Conducting final model optimizations on all 1 trees under GAMMA-based models ....
+
+Inference[0] final GAMMA-based Likelihood: -156575.645653 tree written to file /mnt/ffs24/home/alaminmd/research/distnet/50-taxa/mut0.01h5/ret0/1/RAxML_result.ref_rax
+
+
+Starting final GAMMA-based thorough Optimization on tree 0 likelihood -156575.645653 .... 
+
+Final GAMMA-based Score of best tree -156575.645653
+
+Program execution info written to /mnt/ffs24/home/alaminmd/research/distnet/50-taxa/mut0.01h5/ret0/1/RAxML_info.ref_rax
+Best-scoring ML tree written to: /mnt/ffs24/home/alaminmd/research/distnet/50-taxa/mut0.01h5/ret0/1/RAxML_bestTree.ref_rax
+
+Overall execution time: 13286.750155 secs or 3.690764 hours or 0.153782 days
+
+
+WARNING: The number of threads is currently set to 0
+You can specify the number of threads to run via -T numberOfThreads
+NumberOfThreads must be set to an integer value greater than 1
+
+RAxML, will now set the number of threads automatically to 2 !
+
+
+RAxML can't, parse the alignment file as phylip file 
+it will now try to parse it as FASTA file
+
+IMPORTANT WARNING: Alignment column 1230 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12723 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12724 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12725 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12726 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12727 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12728 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12729 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12730 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12731 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12732 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12733 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12734 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12735 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12736 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12737 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12738 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12739 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12740 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12741 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12742 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12743 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12744 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12745 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12746 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12747 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12748 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12749 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12750 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12751 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12752 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12753 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12754 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12755 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12756 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12757 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12758 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12759 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12760 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12761 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12762 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12763 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12764 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12765 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12766 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12767 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12768 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12769 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18664 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18665 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18666 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18667 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18668 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18669 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18674 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18675 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18676 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18677 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18678 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18679 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18680 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18681 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18682 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23840 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23841 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23842 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23843 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23844 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23845 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23846 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23847 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23848 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23849 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23850 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23851 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23852 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23853 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23854 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23855 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23856 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23857 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23858 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23859 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23860 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23861 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23862 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23863 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23864 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23865 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23866 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28801 contains only undetermined values which will be treated as missing data
+
+IMPORTANT WARNING
+Found 91 columns that contain only undetermined values which will be treated as missing data.
+Normally these columns should be excluded from the analysis.
+
+An alignment file with undetermined columns removed has already
+been printed to file aln.fa.reduced
+
+
+Using BFGS method to optimize GTR rate parameters, to disable this specify "--no-bfgs" 
+
+
+Alignment has 91 completely undetermined sites that will be automatically removed from the input data
+
+
+This is the RAxML Master Pthread
+
+This is RAxML Worker Pthread Number: 1
+
+
+This is RAxML version 8.2.12 released by Alexandros Stamatakis on May 2018.
+
+With greatly appreciated code contributions by:
+Andre Aberer      (HITS)
+Simon Berger      (HITS)
+Alexey Kozlov     (HITS)
+Kassian Kobert    (HITS)
+David Dao         (KIT and HITS)
+Sarah Lutteropp   (KIT and HITS)
+Nick Pattengale   (Sandia)
+Wayne Pfeiffer    (SDSC)
+Akifumi S. Tanabe (NRIFS)
+Charlie Taylor    (UF)
+
+
+Alignment has 4888 distinct alignment patterns
+
+Proportion of gaps and completely undetermined characters in this alignment: 1.82%
+
+RAxML Model Optimization up to an accuracy of 0.100000 log likelihood units
+
+Using 1 distinct models/data partitions with joint branch length optimization
+
+
+All free model parameters will be estimated by RAxML
+GAMMA model of rate heterogeneity, ML estimate of alpha-parameter
+
+GAMMA Model parameters will be estimated up to an accuracy of 0.1000000000 Log Likelihood units
+
+Partition: 0
+Alignment Patterns: 4888
+Name: No Name Provided
+DataType: DNA
+Substitution Matrix: GTR
+
+
+
+
+RAxML was called as follows:
+
+raxmlHPC -f e -t ref_net.rax -m GTRGAMMA -p 88 -n REF -s aln.fa 
+
+
+
+Model parameters (binary file format) written to: /mnt/ffs24/home/alaminmd/research/distnet/50-taxa/mut0.01h5/ret0/1/RAxML_binaryModelParameters.REF
+295.575028 -156575.654665
+
+
+Overall Time for Tree Evaluation 295.580121
+Final GAMMA  likelihood: -156575.654665
+
+Number of free parameters for AIC-TEST(BR-LEN): 106
+Number of free parameters for AIC-TEST(NO-BR-LEN): 9
+
+
+Model Parameters of Partition 0, Name: No Name Provided, Type of Data: DNA
+alpha: 3.558364
+Tree-Length: 0.593313
+rate A <-> C: 1.303035
+rate A <-> G: 3.584990
+rate A <-> T: 0.514953
+rate C <-> G: 1.110319
+rate C <-> T: 4.550750
+rate G <-> T: 1.000000
+
+freq pi(A): 0.296003
+freq pi(C): 0.193226
+freq pi(G): 0.201443
+freq pi(T): 0.309328
+
+Final tree written to:                 /mnt/ffs24/home/alaminmd/research/distnet/50-taxa/mut0.01h5/ret0/1/RAxML_result.REF
+Execution Log File written to:         /mnt/ffs24/home/alaminmd/research/distnet/50-taxa/mut0.01h5/ret0/1/RAxML_log.REF
+
+ . BalLS branch lengths will be assigned to the tree.
+
+ . This analysis will run on 1 threads.
+
+#  Analysing dataset 1
+
+ . 91 sites are made from completely undetermined states ('X', '-', '?' or 'N')...
+
+ . Computing pairwise distances...
+
+ . Warning: Triangular inequality violation.
+
+ . You may ask for triangular inequality correction using the '-q' option.
+
+ . Reading input tree...
+
+ . Tree length is 0.593313.
+
+ . Time used 0h00m01s
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374051 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374055 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374056 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '1.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374081 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374082 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374085 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '2.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374157 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374160 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374162 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '3.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374210 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374211 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374212 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '4.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374245 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374246 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374247 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '5.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374282 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374283 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374284 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '6.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374330 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374333 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374334 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '7.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374397 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374400 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374401 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '8.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374448 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374450 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374452 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '9.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374490 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374492 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374495 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '10.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374513 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374514 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374516 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '11.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374571 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374573 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374574 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '12.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374627 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374631 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374636 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '13.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374677 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374678 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374679 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '14.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374719 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374720 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374721 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '15.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374754 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374756 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374761 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '16.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374803 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374805 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374807 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '17.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374888 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374889 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374890 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '18.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374913 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374915 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374916 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '19.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374949 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374950 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2374951 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '20.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375005 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375006 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375007 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '21.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375054 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375058 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375061 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '22.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375118 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375119 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375120 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '23.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375161 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375163 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375164 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '24.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375197 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375199 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375201 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '25.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375247 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375248 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375249 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '26.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375292 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375293 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375294 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '27.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375329 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375330 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375332 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '28.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375389 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375391 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375393 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '29.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375436 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375437 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375439 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '30.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375463 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375465 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375468 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '31.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375504 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375505 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375506 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '32.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375533 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375536 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375538 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '33.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375576 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375578 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375579 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '34.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375630 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375631 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375632 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '35.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375664 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375667 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375670 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '36.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375701 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375702 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375703 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '37.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375753 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375756 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375757 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '38.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375788 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375790 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375794 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '39.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375830 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375831 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375832 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '40.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375873 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375874 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375875 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '41.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375901 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375904 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375907 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '42.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375961 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375962 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2375963 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '43.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2376011 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2376014 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2376015 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '44.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2376031 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2376034 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2376035 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '45.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2376074 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2376076 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2376077 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '46.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2376122 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2376127 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2376133 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '47.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2376176 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2376177 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2376178 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '48.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2376228 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2376229 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2376230 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '49.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2376253 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/split_ref_query.py aln.fa $i ${i}.fa ref.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2376256 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2376258 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py placement_apple.jplace ${i}_p_apples.tree
+rm: cannot remove '50.fa': No such file or directory
+rm: cannot remove 'ref.fa': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2376262 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/delta-error.py $num_taxa $rep true_net.net ref_net.rax
+mv: cannot stat 'placement_errors*': No such file or directory
+mv: cannot stat 'backbone_errors*': No such file or directory
+mv: cannot stat 'delta_error*': No such file or directory
+rm: cannot remove '*apples.tree': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2376277 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/leave-one-out.py $rep ref_net.rax $num_taxa glass_matrix_rooted_genetrees_with_bl_${h}_${num_taxa}_${r}_${rep}.txt_m.tsv one-shot-true.txt
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2376278 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/delta-error-2.py $num_taxa $rep true_net.net ref_net.rax
+mv: cannot stat 'placement_errors*': No such file or directory
+mv: cannot stat 'backbone_errors*': No such file or directory
+mv: cannot stat 'delta_error*': No such file or directory
+rm: cannot remove '*_p_*': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2376283 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/leave-one-out.py $rep ref_net.rax $num_taxa glass_matrix_rooted_genetrees_with_bl_${h}_${num_taxa}_${r}_${rep}.txt_estimated.tsv one-shot-est.txt
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2376284 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/delta-error-2.py $num_taxa $rep true_net.net ref_net.rax
+mv: cannot stat 'placement_errors*': No such file or directory
+mv: cannot stat 'backbone_errors*': No such file or directory
+mv: cannot stat 'delta_error*': No such file or directory
+rm: cannot remove '*_p_*': No such file or directory
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2376289 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/remove_taxon_from_fasta.py output_${h}_${num_taxa}_${r}_${rep}_all_aln.fasta $((num_taxa + 1)) aln.fa
+/var/lib/slurmd/job64199681/slurm_script: line 57: 2376290 Illegal instruction     (core dumped) python /mnt/home/alaminmd/research/scripts/fasta_phylip.py aln.fa aln.phy
+
+WARNING: The number of threads is currently set to 0
+You can specify the number of threads to run via -T numberOfThreads
+NumberOfThreads must be set to an integer value greater than 1
+
+RAxML, will now set the number of threads automatically to 2 !
+
+
+RAxML can't, parse the alignment file as phylip file 
+it will now try to parse it as FASTA file
+
+IMPORTANT WARNING: Alignment column 562 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 563 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 564 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 565 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 566 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 2685 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 2686 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 2687 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 2688 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 2689 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8596 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 9892 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 9893 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 9894 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 9895 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 9896 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 9897 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 9898 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 9899 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 9900 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 9901 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 9902 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 9903 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 9904 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 15819 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 15820 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18133 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18134 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18191 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 24139 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28295 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28296 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28297 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28298 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28299 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28300 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28301 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28302 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28303 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28304 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28305 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28306 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28307 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28308 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28309 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28310 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28311 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28312 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28313 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28314 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28315 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28316 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28317 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28318 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28319 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28320 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28321 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28322 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28323 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28324 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28325 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28326 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28327 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28328 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28329 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28330 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28331 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28332 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28333 contains only undetermined values which will be treated as missing data
+IMPORTAslurmstepd: error: *** JOB 64199681 ON skl-134 CANCELLED AT 2025-11-17T04:00:36 DUE TO TIME LIMIT ***

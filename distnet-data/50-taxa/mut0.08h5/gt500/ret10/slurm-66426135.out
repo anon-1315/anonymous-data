@@ -1,0 +1,52 @@
+rm: cannot remove 'all_ils.txt': No such file or directory
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/ils_calculation.py", line 12, in <module>
+    with open(species_tree_file,'r') as stf:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '500.txt'
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/ils_calculation.py", line 12, in <module>
+    with open(species_tree_file,'r') as stf:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '500.txt'
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/ils_calculation.py", line 12, in <module>
+    with open(species_tree_file,'r') as stf:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '500.txt'
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/ils_calculation.py", line 12, in <module>
+    with open(species_tree_file,'r') as stf:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '500.txt'
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/ils_calculation.py", line 12, in <module>
+    with open(species_tree_file,'r') as stf:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '500.txt'
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/ils_calculation.py", line 12, in <module>
+    with open(species_tree_file,'r') as stf:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '500.txt'
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/ils_calculation.py", line 12, in <module>
+    with open(species_tree_file,'r') as stf:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '500.txt'
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/ils_calculation.py", line 12, in <module>
+    with open(species_tree_file,'r') as stf:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '500.txt'
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/ils_calculation.py", line 12, in <module>
+    with open(species_tree_file,'r') as stf:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '500.txt'
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/ils_calculation.py", line 12, in <module>
+    with open(species_tree_file,'r') as stf:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '500.txt'
+No numeric values found.

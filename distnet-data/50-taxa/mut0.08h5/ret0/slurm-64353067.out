@@ -1,0 +1,459 @@
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmp8x12fd8w (no NNI) (no SPR)
+Total branch-length 4.097 after 0.24 sec
+Total time: 0.35 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:19:04] APPLES finished in 1.018 seconds.
+Plain Newick tree written to: 1_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmp81o06mth (no NNI) (no SPR)
+Total branch-length 4.204 after 0.24 sec
+Total time: 0.35 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:19:06] APPLES finished in 0.926 seconds.
+Plain Newick tree written to: 2_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmp3_k9c60e (no NNI) (no SPR)
+Total branch-length 4.115 after 0.24 sec
+Total time: 0.35 seconds Unique: 49/49 Bad splits: 3/46 Worst delta-Len 0.002
+WARNING:root:[06:19:08] APPLES finished in 0.915 seconds.
+Plain Newick tree written to: 3_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmp27fgnbrs (no NNI) (no SPR)
+Total branch-length 4.208 after 0.24 sec
+Total time: 0.35 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:19:10] APPLES finished in 0.922 seconds.
+Plain Newick tree written to: 4_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmpgon__rem (no NNI) (no SPR)
+Total branch-length 4.172 after 0.24 sec
+Total time: 0.35 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:19:12] APPLES finished in 0.932 seconds.
+Plain Newick tree written to: 5_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmpv6a4fwr0 (no NNI) (no SPR)
+Total branch-length 4.207 after 0.24 sec
+Total time: 0.35 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:19:14] APPLES finished in 0.930 seconds.
+Plain Newick tree written to: 6_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmppdzskkg2 (no NNI) (no SPR)
+Total branch-length 4.157 after 0.24 sec
+Total time: 0.35 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:19:16] APPLES finished in 0.926 seconds.
+Plain Newick tree written to: 7_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmp92xt518b (no NNI) (no SPR)
+Total branch-length 4.198 after 0.24 sec
+Total time: 0.35 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:19:18] APPLES finished in 0.916 seconds.
+Plain Newick tree written to: 8_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmpg1pupgaq (no NNI) (no SPR)
+Total branch-length 4.171 after 0.24 sec
+Total time: 0.35 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:19:20] APPLES finished in 0.903 seconds.
+Plain Newick tree written to: 9_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmps71b7ppd (no NNI) (no SPR)
+Total branch-length 4.146 after 0.24 sec
+Total time: 0.35 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:19:23] APPLES finished in 0.918 seconds.
+Plain Newick tree written to: 10_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmp8a7gdyat (no NNI) (no SPR)
+Total branch-length 4.203 after 0.24 sec
+Total time: 0.35 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:19:25] APPLES finished in 0.928 seconds.
+Plain Newick tree written to: 11_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmps_2fotur (no NNI) (no SPR)
+Total branch-length 4.160 after 0.24 sec
+Total time: 0.35 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:19:27] APPLES finished in 0.914 seconds.
+Plain Newick tree written to: 12_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmp_3vrk2o6 (no NNI) (no SPR)
+Total branch-length 4.209 after 0.24 sec
+Total time: 0.35 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:19:29] APPLES finished in 0.911 seconds.
+Plain Newick tree written to: 13_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmpqeedwcpa (no NNI) (no SPR)
+Total branch-length 4.209 after 0.24 sec
+Total time: 0.35 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:19:31] APPLES finished in 0.921 seconds.
+Plain Newick tree written to: 14_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmpmvgyyjjy (no NNI) (no SPR)
+Total branch-length 4.185 after 0.24 sec
+Total time: 0.36 seconds Unique: 49/49 Bad splits: 1/46 Worst delta-Len 0.001
+WARNING:root:[06:19:33] APPLES finished in 0.926 seconds.
+Plain Newick tree written to: 15_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmpcuasi371 (no NNI) (no SPR)
+Total branch-length 4.185 after 0.24 sec
+Total time: 0.36 seconds Unique: 49/49 Bad splits: 1/46 Worst delta-Len 0.000
+WARNING:root:[06:19:35] APPLES finished in 0.931 seconds.
+Plain Newick tree written to: 16_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmpwrbpxblh (no NNI) (no SPR)
+Total branch-length 4.165 after 0.24 sec
+Total time: 0.36 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:19:37] APPLES finished in 0.920 seconds.
+Plain Newick tree written to: 17_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmp60ar8fuh (no NNI) (no SPR)
+Total branch-length 4.205 after 0.24 sec
+Total time: 0.36 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:19:39] APPLES finished in 0.924 seconds.
+Plain Newick tree written to: 18_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmpd90o78sx (no NNI) (no SPR)
+Total branch-length 4.182 after 0.24 sec
+Total time: 0.36 seconds Unique: 49/49 Bad splits: 1/46 Worst delta-Len 0.000
+WARNING:root:[06:19:41] APPLES finished in 0.937 seconds.
+Plain Newick tree written to: 19_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmphu1ni4bz (no NNI) (no SPR)
+Total branch-length 4.080 after 0.24 sec
+Total time: 0.35 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:19:43] APPLES finished in 0.940 seconds.
+Plain Newick tree written to: 20_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmpokzycpn6 (no NNI) (no SPR)
+Total branch-length 4.213 after 0.24 sec
+Total time: 0.36 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:19:45] APPLES finished in 0.933 seconds.
+Plain Newick tree written to: 21_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmpks7ao8_c (no NNI) (no SPR)
+Total branch-length 4.199 after 0.24 sec
+Total time: 0.36 seconds Unique: 49/49 Bad splits: 3/46 Worst delta-Len 0.001
+WARNING:root:[06:19:47] APPLES finished in 0.921 seconds.
+Plain Newick tree written to: 22_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmp994q_k4v (no NNI) (no SPR)
+Total branch-length 4.198 after 0.24 sec
+Total time: 0.36 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:19:50] APPLES finished in 0.932 seconds.
+Plain Newick tree written to: 23_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmpzlyqw7oy (no NNI) (no SPR)
+Total branch-length 4.179 after 0.24 sec
+Total time: 0.36 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:19:52] APPLES finished in 0.947 seconds.
+Plain Newick tree written to: 24_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmpt51hzqq5 (no NNI) (no SPR)
+Total branch-length 4.182 after 0.24 sec
+Total time: 0.36 seconds Unique: 49/49 Bad splits: 1/46 Worst delta-Len 0.001
+WARNING:root:[06:19:54] APPLES finished in 0.940 seconds.
+Plain Newick tree written to: 25_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmp4ejxkr12 (no NNI) (no SPR)
+Total branch-length 4.200 after 0.24 sec
+Total time: 0.36 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:19:56] APPLES finished in 0.929 seconds.
+Plain Newick tree written to: 26_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmptgh8ie0_ (no NNI) (no SPR)
+Total branch-length 4.202 after 0.24 sec
+Total time: 0.36 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.000
+WARNING:root:[06:19:58] APPLES finished in 0.942 seconds.
+Plain Newick tree written to: 27_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmpwua7ht8w (no NNI) (no SPR)
+Total branch-length 4.202 after 0.24 sec
+Total time: 0.36 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:20:00] APPLES finished in 0.936 seconds.
+Plain Newick tree written to: 28_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmpt0uwl7cv (no NNI) (no SPR)
+Total branch-length 4.207 after 0.24 sec
+Total time: 0.36 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:20:02] APPLES finished in 0.934 seconds.
+Plain Newick tree written to: 29_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmp8ab40m47 (no NNI) (no SPR)
+Total branch-length 4.124 after 0.24 sec
+Total time: 0.36 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:20:04] APPLES finished in 0.934 seconds.
+Plain Newick tree written to: 30_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmp6xch9z7c (no NNI) (no SPR)
+Total branch-length 4.161 after 0.24 sec
+Total time: 0.36 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:20:06] APPLES finished in 0.931 seconds.
+Plain Newick tree written to: 31_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmp947c69cp (no NNI) (no SPR)
+Total branch-length 4.200 after 0.24 sec
+Total time: 0.36 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:20:09] APPLES finished in 0.929 seconds.
+Plain Newick tree written to: 32_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmp5zwmfrgr (no NNI) (no SPR)
+Total branch-length 4.203 after 0.24 sec
+Total time: 0.36 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:20:11] APPLES finished in 0.941 seconds.
+Plain Newick tree written to: 33_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmpsxe_5s65 (no NNI) (no SPR)
+Total branch-length 4.151 after 0.24 sec
+Total time: 0.35 seconds Unique: 49/49 Bad splits: 1/46 Worst delta-Len 0.001
+WARNING:root:[06:20:13] APPLES finished in 0.940 seconds.
+Plain Newick tree written to: 34_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmpofi51wn6 (no NNI) (no SPR)
+Total branch-length 4.070 after 0.24 sec
+Total time: 0.36 seconds Unique: 49/49 Bad splits: 3/46 Worst delta-Len 0.001
+/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py:1094: UserWarning: TreeSwift's rerooting functionality is poorly tested and likely has bugs. It will be fixed in a future release
+  warn("TreeSwift's rerooting functionality is poorly tested and likely has bugs. It will be fixed in a future release")
+WARNING:root:[06:20:15] APPLES finished in 0.947 seconds.
+Plain Newick tree written to: 35_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmp6tzw9xmx (no NNI) (no SPR)
+Total branch-length 4.207 after 0.24 sec
+Total time: 0.36 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:20:17] APPLES finished in 0.943 seconds.
+Plain Newick tree written to: 36_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmpmx_0m19m (no NNI) (no SPR)
+Total branch-length 4.183 after 0.24 sec
+Total time: 0.36 seconds Unique: 49/49 Bad splits: 1/46 Worst delta-Len 0.001
+WARNING:root:[06:20:19] APPLES finished in 0.937 seconds.
+Plain Newick tree written to: 37_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmpf03x3_ak (no NNI) (no SPR)
+Total branch-length 4.203 after 0.24 sec
+Total time: 0.36 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:20:21] APPLES finished in 0.936 seconds.
+Plain Newick tree written to: 38_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmpuo65_0q2 (no NNI) (no SPR)
+Total branch-length 4.203 after 0.24 sec
+Total time: 0.36 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:20:23] APPLES finished in 0.928 seconds.
+Plain Newick tree written to: 39_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmplhriv69c (no NNI) (no SPR)
+Total branch-length 4.213 after 0.24 sec
+Total time: 0.36 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:20:25] APPLES finished in 0.918 seconds.
+Plain Newick tree written to: 40_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmppdvw_fd7 (no NNI) (no SPR)
+Total branch-length 4.167 after 0.24 sec
+Total time: 0.36 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:20:27] APPLES finished in 0.927 seconds.
+Plain Newick tree written to: 41_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmpm8tjhj2t (no NNI) (no SPR)
+Total branch-length 4.209 after 0.24 sec
+Total time: 0.36 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:20:29] APPLES finished in 0.927 seconds.
+Plain Newick tree written to: 42_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmph9jw8ovi (no NNI) (no SPR)
+Total branch-length 4.199 after 0.24 sec
+Total time: 0.36 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:20:31] APPLES finished in 0.929 seconds.
+Plain Newick tree written to: 43_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmpafuky2pc (no NNI) (no SPR)
+Total branch-length 4.139 after 0.24 sec
+Total time: 0.35 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:20:34] APPLES finished in 0.939 seconds.
+Plain Newick tree written to: 44_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmpee1h989_ (no NNI) (no SPR)
+Total branch-length 4.158 after 0.24 sec
+Total time: 0.35 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:20:36] APPLES finished in 0.942 seconds.
+Plain Newick tree written to: 45_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmpyv78obvf (no NNI) (no SPR)
+Total branch-length 4.171 after 0.24 sec
+Total time: 0.36 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:20:38] APPLES finished in 0.918 seconds.
+Plain Newick tree written to: 46_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmp961wn25b (no NNI) (no SPR)
+Total branch-length 4.206 after 0.24 sec
+Total time: 0.36 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:20:40] APPLES finished in 0.938 seconds.
+Plain Newick tree written to: 47_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmpc75o7_0i (no NNI) (no SPR)
+Total branch-length 4.177 after 0.24 sec
+Total time: 0.36 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:20:42] APPLES finished in 0.927 seconds.
+Plain Newick tree written to: 48_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmpzn0cm7oh (no NNI) (no SPR)
+Total branch-length 4.168 after 0.24 sec
+Total time: 0.36 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:20:44] APPLES finished in 0.936 seconds.
+Plain Newick tree written to: 49_p_apples.tree
+FastTree Version 2.1.11 SSE3
+Alignment: standard input
+Nucleotide distances: Jukes-Cantor Joins: balanced Support: none
+Start at tree from /tmp/local/64353067/tmpwywu613n (no NNI) (no SPR)
+Total branch-length 4.198 after 0.24 sec
+Total time: 0.36 seconds Unique: 49/49 Bad splits: 2/46 Worst delta-Len 0.001
+WARNING:root:[06:20:46] APPLES finished in 0.937 seconds.
+Plain Newick tree written to: 50_p_apples.tree
+rm: cannot remove 'placement_errors*': No such file or directory
+rm: cannot remove 'backbone_errors*': No such file or directory
+rm: cannot remove 'delta_error*': No such file or directory
+JobId=64353067 JobName=Name_of_Job
+   UserId=alaminmd(6002194) GroupId=cse(2010) MCS_label=N/A
+   Priority=59959 Nice=0 Account=liulab QOS=normal
+   JobState=RUNNING Reason=None Dependency=(null)
+   Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:01:55 TimeLimit=03:59:00 TimeMin=N/A
+   SubmitTime=2025-11-19T06:18:46 EligibleTime=2025-11-19T06:18:46
+   AccrueTime=2025-11-19T06:18:46
+   StartTime=2025-11-19T06:18:51 EndTime=2025-11-19T10:17:51 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2025-11-19T06:18:51 Scheduler=Main
+   Partition=liulab AllocNode:Sid=dev-amd24:679548
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=skl-134
+   BatchHost=skl-134
+   NumNodes=1 NumCPUs=1 NumTasks=1 CPUs/Task=1 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=1,mem=64G,node=1,billing=13
+   AllocTRES=cpu=1,mem=64G,node=1,billing=13
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=1 MinMemoryCPU=64G MinTmpDiskNode=0
+   Features=[intel18|(amr|acm)|nvf|nal|nif|agg|agx|(nfh|neh)|nel] DelayBoot=00:00:00
+   OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null)
+   Command=/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh
+   WorkDir=/mnt/ffs24/home/alaminmd/research/distnet/50-taxa/mut0.08h5/ret0
+   Comment=stdout=/mnt/ffs24/home/alaminmd/research/distnet/50-taxa/mut0.08h5/ret0/slurm-64353067.out 
+   StdErr=/mnt/ffs24/home/alaminmd/research/distnet/50-taxa/mut0.08h5/ret0/slurm-64353067.out
+   StdIn=/dev/null
+   StdOut=/mnt/ffs24/home/alaminmd/research/distnet/50-taxa/mut0.08h5/ret0/slurm-64353067.out
+   TresPerTask=cpu=1
+   
+
+
+SLURM Job ID: 64353067
+WrkDir=/mnt/ffs24/home/alaminmd/research/distnet/50-taxa/mut0.08h5/ret0
+===================================================================================
+          JobID |            64353067 |      64353067.batch |     64353067.extern |
+        JobName |         Name_of_Job |               batch |              extern |
+           User |            alaminmd |                     |                     |
+       NodeList |             skl-134 |             skl-134 |             skl-134 |
+         NNodes |                   1 |                   1 |                   1 |
+         NTasks |                     |                   1 |                   1 |
+          NCPUS |                   1 |                   1 |                   1 |
+      AllocGRES |                     |                     |                     |
+         ReqMem |                 64G |                     |                     |
+      Timelimit |            03:59:00 |                     |                     |
+        Elapsed |            00:01:56 |            00:01:56 |            00:01:56 |
+       TotalCPU |            00:00:00 |            00:01:34 |            00:00:00 |
+     AveCPULoad |                     |            0.810345 |                     |
+         MaxRSS |                     |             108748K |                168K |
+      MaxVMSize |                     |                     |                     |
+          Start | 2025-11-19T06:18:51 | 2025-11-19T06:18:51 | 2025-11-19T06:18:51 |
+            End |             Unknown |             Unknown |             Unknown |
+       ExitCode |                 0:0 |                 0:0 |                 0:0 |
+          State |             RUNNING |             RUNNING |             RUNNING |
+===================================================================================

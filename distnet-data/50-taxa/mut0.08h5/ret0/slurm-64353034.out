@@ -1,0 +1,508 @@
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 97465 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 97484 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 97502 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 97518 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 97534 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 97551 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 97567 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 97583 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 97602 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 97618 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 97634 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 97651 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 97667 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 97683 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 97701 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 97719 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 97735 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 97751 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 97767 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 97783 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 97800 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 97827 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 97849 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 97865 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 97881 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 97897 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 97913 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 97929 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 97945 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 97961 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 97977 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 98001 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 98017 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 98034 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 98050 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 98066 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 98082 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 98098 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 98114 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 98130 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 98147 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 98163 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 98179 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 98195 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 98211 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 98229 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 98245 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 98261 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 98277 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+/mnt/home/alaminmd/research/scripts/distnetscripts/apples/time-memory-apples.sh: line 33: 98293 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+rm: cannot remove 'placement_errors*': No such file or directory
+rm: cannot remove 'backbone_errors*': No such file or directory
+rm: cannot remove 'delta_error*': No such file or directory
+rm: cannot remove '*apples.tree': No such file or directory
+JobId=64353034 JobName=Name_of_Job
+   UserId=alaminmd(6002194) GroupId=cse(2010) MCS_label=N/A
+   Priority=59959 Nice=0 Account=liulab QOS=normal
+   JobState=RUNNING Reason=None Dependency=(null)
+   Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:44 TimeLimit=03:59:00 TimeMin=N/A
+   SubmitTime=2025-11-19T06:15:26 EligibleTime=2025-11-19T06:15:26
+   AccrueTime=2025-11-19T06:15:26
+   StartTime=2025-11-19T06:15:32 EndTime=2025-11-19T10:14:32 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2025-11-19T06:15:32 Scheduler=Main
+   Partition=liulab AllocNode:Sid=dev-amd24:679548
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=amr-000
+   BatchHost=amr-000
+   NumNodes=1 NumCPUs=1 NumTasks=1 CPUs/Task=1 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=1,mem=64G,node=1,billing=13
+   AllocTRES=cpu=1,mem=64G,node=1,billing=13
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=1 MinMemoryCPU=64G MinTmpDiskNode=0
+   Features=[intel18|(amr|acm)|nvf|nal|nif|agg|agx|(nfh|neh)|nel] DelayBoot=00:00:00
+   OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null)
+   Command=/mnt/home/alaminmd/research/scripts/distnetscripts/time-memeory-run.sh
+   WorkDir=/mnt/ffs24/home/alaminmd/research/distnet/50-taxa/mut0.08h5/ret0
+   Comment=stdout=/mnt/ffs24/home/alaminmd/research/distnet/50-taxa/mut0.08h5/ret0/slurm-64353034.out 
+   StdErr=/mnt/ffs24/home/alaminmd/research/distnet/50-taxa/mut0.08h5/ret0/slurm-64353034.out
+   StdIn=/dev/null
+   StdOut=/mnt/ffs24/home/alaminmd/research/distnet/50-taxa/mut0.08h5/ret0/slurm-64353034.out
+   TresPerTask=cpu=1
+   
+
+
+SLURM Job ID: 64353034
+WrkDir=/mnt/ffs24/home/alaminmd/research/distnet/50-taxa/mut0.08h5/ret0
+===================================================================================
+          JobID |            64353034 |      64353034.batch |     64353034.extern |
+        JobName |         Name_of_Job |               batch |              extern |
+           User |            alaminmd |                     |                     |
+       NodeList |             amr-000 |             amr-000 |             amr-000 |
+         NNodes |                   1 |                   1 |                   1 |
+         NTasks |                     |                   1 |                   1 |
+          NCPUS |                   1 |                   1 |                   1 |
+      AllocGRES |                     |                     |                     |
+         ReqMem |                 64G |                     |                     |
+      Timelimit |            03:59:00 |                     |                     |
+        Elapsed |            00:00:44 |            00:00:44 |            00:00:44 |
+       TotalCPU |            00:00:00 |            00:00:31 |            00:00:00 |
+     AveCPULoad |                     |            0.704545 |                     |
+         MaxRSS |                     |             486616K |                168K |
+      MaxVMSize |                     |                     |                     |
+          Start | 2025-11-19T06:15:32 | 2025-11-19T06:15:32 | 2025-11-19T06:15:32 |
+            End |             Unknown |             Unknown |             Unknown |
+       ExitCode |                 0:0 |                 0:0 |                 0:0 |
+          State |             RUNNING |             RUNNING |             RUNNING |
+===================================================================================

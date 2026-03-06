@@ -1,0 +1,5 @@
+rm: cannot remove 'all_divs.txt': No such file or directory
+Successfully removed taxon '501'.
+Successfully removed taxon '501'.
+Successfully removed taxon '501'.
+slurmstepd: error: *** JOB 64249723 ON skl-134 CANCELLED AT 2025-11-17T22:56:46 DUE TO TIME LIMIT ***

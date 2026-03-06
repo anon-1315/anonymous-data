@@ -1,0 +1,55 @@
+(((28,((41,(17,50)),(18,(15,31)))),((((19,42),(11,12)),(38,(26,(4,40)))),(((43,45),(46,6)),(49,(29,(22,(48,5))))))),(9,((16,44),((24,(3,(32,39))),((27,(13,47)),(20,((25,7),((33,36),((21,(10,35)),((8,(34,((14,(23,(2,30))),1))),37))))))))));
+JobId=64351319 JobName=Name_of_Job
+   UserId=alaminmd(6002194) GroupId=cse(2010) MCS_label=N/A
+   Priority=59802 Nice=0 Account=liulab QOS=normal
+   JobState=RUNNING Reason=None Dependency=(null)
+   Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:04 TimeLimit=03:59:00 TimeMin=N/A
+   SubmitTime=2025-11-19T04:27:01 EligibleTime=2025-11-19T04:27:01
+   AccrueTime=2025-11-19T04:27:01
+   StartTime=2025-11-19T04:27:09 EndTime=2025-11-19T08:26:09 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2025-11-19T04:27:09 Scheduler=Main
+   Partition=liulab AllocNode:Sid=dev-amd24:195039
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=amr-166
+   BatchHost=amr-166
+   NumNodes=1 NumCPUs=1 NumTasks=1 CPUs/Task=1 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=1,mem=64G,node=1,billing=13
+   AllocTRES=cpu=1,mem=64G,node=1,billing=13
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=1 MinMemoryCPU=64G MinTmpDiskNode=0
+   Features=[intel18|(amr|acm)|nvf|nal|nif|agg|agx|(nfh|neh)|nel] DelayBoot=00:00:00
+   OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null)
+   Command=/mnt/home/alaminmd/research/scripts/distnetscripts/time-memeory-run.sh
+   WorkDir=/mnt/ffs24/home/alaminmd/research/distnet/50-taxa/mut0.08h5/ret0
+   Comment=stdout=/mnt/ffs24/home/alaminmd/research/distnet/50-taxa/mut0.08h5/ret0/slurm-64351319.out 
+   StdErr=/mnt/ffs24/home/alaminmd/research/distnet/50-taxa/mut0.08h5/ret0/slurm-64351319.out
+   StdIn=/dev/null
+   StdOut=/mnt/ffs24/home/alaminmd/research/distnet/50-taxa/mut0.08h5/ret0/slurm-64351319.out
+   TresPerTask=cpu=1
+   
+
+
+SLURM Job ID: 64351319
+WrkDir=/mnt/ffs24/home/alaminmd/research/distnet/50-taxa/mut0.08h5/ret0
+===================================================================================
+          JobID |            64351319 |      64351319.batch |     64351319.extern |
+        JobName |         Name_of_Job |               batch |              extern |
+           User |            alaminmd |                     |                     |
+       NodeList |             amr-166 |             amr-166 |             amr-166 |
+         NNodes |                   1 |                   1 |                   1 |
+         NTasks |                     |                   1 |                   1 |
+          NCPUS |                   1 |                   1 |                   1 |
+      AllocGRES |                     |                     |                     |
+         ReqMem |                 64G |                     |                     |
+      Timelimit |            03:59:00 |                     |                     |
+        Elapsed |            00:00:05 |            00:00:05 |            00:00:05 |
+       TotalCPU |            00:00:00 |            00:00:02 |            00:00:00 |
+     AveCPULoad |                     |                 0.4 |                     |
+         MaxRSS |                     |              13608K |                168K |
+      MaxVMSize |                     |                     |                     |
+          Start | 2025-11-19T04:27:09 | 2025-11-19T04:27:09 | 2025-11-19T04:27:09 |
+            End |             Unknown |             Unknown |             Unknown |
+       ExitCode |                 0:0 |                 0:0 |                 0:0 |
+          State |             RUNNING |             RUNNING |             RUNNING |
+===================================================================================

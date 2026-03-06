@@ -1,0 +1,71 @@
+rm: cannot remove 'all_divs.txt': No such file or directory
+Successfully removed taxon '201'.
+Successfully removed taxon '201'.
+Successfully removed taxon '201'.
+Successfully removed taxon '201'.
+Successfully removed taxon '201'.
+/var/lib/slurmd/job64248987/slurm_script: line 12: cd: 6: No such file or directory
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/remove_taxon_from_fasta.py", line 54, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/remove_taxon_from_fasta.py", line 37, in main
+    with open(args.input_fasta, "r") as infile, open(args.output_fasta, "w") as outfile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'output_5_200_15_6_all_aln.fasta'
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/divergence.py", line 7, in <module>
+    FastaFile = open(file, 'r')
+                ^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '6/aln.fa'
+/var/lib/slurmd/job64248987/slurm_script: line 12: cd: 7: No such file or directory
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/remove_taxon_from_fasta.py", line 54, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/remove_taxon_from_fasta.py", line 37, in main
+    with open(args.input_fasta, "r") as infile, open(args.output_fasta, "w") as outfile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'output_5_200_15_7_all_aln.fasta'
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/divergence.py", line 7, in <module>
+    FastaFile = open(file, 'r')
+                ^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '7/aln.fa'
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/remove_taxon_from_fasta.py", line 54, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/remove_taxon_from_fasta.py", line 37, in main
+    with open(args.input_fasta, "r") as infile, open(args.output_fasta, "w") as outfile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'output_5_200_15_8_all_aln.fasta'
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/divergence.py", line 7, in <module>
+    FastaFile = open(file, 'r')
+                ^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '8/aln.fa'
+/var/lib/slurmd/job64248987/slurm_script: line 12: cd: 9: No such file or directory
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/remove_taxon_from_fasta.py", line 54, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/remove_taxon_from_fasta.py", line 37, in main
+    with open(args.input_fasta, "r") as infile, open(args.output_fasta, "w") as outfile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'output_5_200_15_9_all_aln.fasta'
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/divergence.py", line 7, in <module>
+    FastaFile = open(file, 'r')
+                ^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '9/aln.fa'
+/var/lib/slurmd/job64248987/slurm_script: line 12: cd: 10: No such file or directory
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/remove_taxon_from_fasta.py", line 54, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/remove_taxon_from_fasta.py", line 37, in main
+    with open(args.input_fasta, "r") as infile, open(args.output_fasta, "w") as outfile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'output_5_200_15_10_all_aln.fasta'
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/divergence.py", line 7, in <module>
+    FastaFile = open(file, 'r')
+                ^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '10/aln.fa'
+No numeric values found.

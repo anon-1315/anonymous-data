@@ -1,0 +1,104 @@
+/var/lib/slurmd/job64195016/slurm_script: line 56: 89803 Illegal instruction     (core dumped) python ~/research/scripts/remove_taxon_from_fasta.py output_${h}_${num_taxa}_${r}_${rep}_all_aln.fasta $((num_taxa + 1)) aln.fa
+/var/lib/slurmd/job64195016/slurm_script: line 56: 89804 Illegal instruction     (core dumped) python ~/research/scripts/fasta_phylip.py aln.fa aln.phy
+rm: cannot remove '*.ref_rax': No such file or directory
+
+WARNING: The number of threads is currently set to 0
+You can specify the number of threads to run via -T numberOfThreads
+NumberOfThreads must be set to an integer value greater than 1
+
+RAxML, will now set the number of threads automatically to 2 !
+
+
+RAxML can't, parse the alignment file as phylip file 
+it will now try to parse it as FASTA file
+
+IMPORTANT WARNING: Alignment column 17800 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 17801 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21257 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23551 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23552 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23553 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23554 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23555 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23556 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23557 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23558 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23559 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23560 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23561 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27476 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27477 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27478 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27479 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27480 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27481 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27482 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27483 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27484 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27485 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27486 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27487 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27488 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27489 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27490 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27491 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27492 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27493 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27494 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27495 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27496 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27497 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27498 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27499 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27500 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27501 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27502 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27503 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27504 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27505 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27506 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27507 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27508 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27509 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27510 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27511 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27512 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27513 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27514 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27515 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27516 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27517 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27518 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27519 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27520 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27521 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27522 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27523 contains only undetermined values which will be treated as missing data
+
+IMPORTANT WARNING
+Found 62 columns that contain only undetermined values which will be treated as missing data.
+Normally these columns should be excluded from the analysis.
+
+An alignment file with undetermined columns removed has already
+been printed to file aln.fa.reduced
+
+
+Using BFGS method to optimize GTR rate parameters, to disable this specify "--no-bfgs" 
+
+
+Alignment has 62 completely undetermined sites that will be automatically removed from the input data
+
+
+This is the RAxML Master Pthread
+
+This is RAxML Worker Pthread Number: 1
+
+
+This is RAxML version 8.2.12 released by Alexandros Stamatakis on May 2018.
+
+With greatly appreciated code contributions by:
+Andre Aberer      (HITS)
+Simon Berger      (HITS)
+Alexey Kozlov     (HITS)
+Kassian Kobert    (HITS)
+Davidslurmstepd: error: *** JOB 64195016 ON skl-104 CANCELLED AT 2025-11-16T22:15:21 ***

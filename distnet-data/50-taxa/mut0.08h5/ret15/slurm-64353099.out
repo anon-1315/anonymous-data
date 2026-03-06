@@ -1,0 +1,1027 @@
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1529, in read_tree_newick
+    while parse_label or ts[i] not in {':', ',', ';', ')', '['}:
+                         ~~^^^
+IndexError: string index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/executables/run_apples.py", line 38, in <module>
+    first_read_tree, name_to_node_map, extended_newick_string = prepareTree(options)
+                                                                ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/prepareTree.py", line 11, in prepareTree
+    reestimate_backbone(options)
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/reestimateBackbone.py", line 18, in reestimate_backbone
+    orig_branch_tree = ts.read_tree(options.tree_fp, schema='newick')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1806, in read_tree
+    return schema_to_function[schema.lower()](input)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1538, in read_tree_newick
+    raise RuntimeError(f"Failed to parse string as Newick: {ts}")
+RuntimeError: Failed to parse string as Newick: without_1.tree
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_1.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1529, in read_tree_newick
+    while parse_label or ts[i] not in {':', ',', ';', ')', '['}:
+                         ~~^^^
+IndexError: string index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/executables/run_apples.py", line 38, in <module>
+    first_read_tree, name_to_node_map, extended_newick_string = prepareTree(options)
+                                                                ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/prepareTree.py", line 11, in prepareTree
+    reestimate_backbone(options)
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/reestimateBackbone.py", line 18, in reestimate_backbone
+    orig_branch_tree = ts.read_tree(options.tree_fp, schema='newick')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1806, in read_tree
+    return schema_to_function[schema.lower()](input)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1538, in read_tree_newick
+    raise RuntimeError(f"Failed to parse string as Newick: {ts}")
+RuntimeError: Failed to parse string as Newick: without_2.tree
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_2.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1529, in read_tree_newick
+    while parse_label or ts[i] not in {':', ',', ';', ')', '['}:
+                         ~~^^^
+IndexError: string index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/executables/run_apples.py", line 38, in <module>
+    first_read_tree, name_to_node_map, extended_newick_string = prepareTree(options)
+                                                                ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/prepareTree.py", line 11, in prepareTree
+    reestimate_backbone(options)
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/reestimateBackbone.py", line 18, in reestimate_backbone
+    orig_branch_tree = ts.read_tree(options.tree_fp, schema='newick')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1806, in read_tree
+    return schema_to_function[schema.lower()](input)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1538, in read_tree_newick
+    raise RuntimeError(f"Failed to parse string as Newick: {ts}")
+RuntimeError: Failed to parse string as Newick: without_3.tree
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_3.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1529, in read_tree_newick
+    while parse_label or ts[i] not in {':', ',', ';', ')', '['}:
+                         ~~^^^
+IndexError: string index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/executables/run_apples.py", line 38, in <module>
+    first_read_tree, name_to_node_map, extended_newick_string = prepareTree(options)
+                                                                ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/prepareTree.py", line 11, in prepareTree
+    reestimate_backbone(options)
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/reestimateBackbone.py", line 18, in reestimate_backbone
+    orig_branch_tree = ts.read_tree(options.tree_fp, schema='newick')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1806, in read_tree
+    return schema_to_function[schema.lower()](input)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1538, in read_tree_newick
+    raise RuntimeError(f"Failed to parse string as Newick: {ts}")
+RuntimeError: Failed to parse string as Newick: without_4.tree
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_4.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1529, in read_tree_newick
+    while parse_label or ts[i] not in {':', ',', ';', ')', '['}:
+                         ~~^^^
+IndexError: string index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/executables/run_apples.py", line 38, in <module>
+    first_read_tree, name_to_node_map, extended_newick_string = prepareTree(options)
+                                                                ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/prepareTree.py", line 11, in prepareTree
+    reestimate_backbone(options)
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/reestimateBackbone.py", line 18, in reestimate_backbone
+    orig_branch_tree = ts.read_tree(options.tree_fp, schema='newick')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1806, in read_tree
+    return schema_to_function[schema.lower()](input)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1538, in read_tree_newick
+    raise RuntimeError(f"Failed to parse string as Newick: {ts}")
+RuntimeError: Failed to parse string as Newick: without_5.tree
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_5.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1529, in read_tree_newick
+    while parse_label or ts[i] not in {':', ',', ';', ')', '['}:
+                         ~~^^^
+IndexError: string index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/executables/run_apples.py", line 38, in <module>
+    first_read_tree, name_to_node_map, extended_newick_string = prepareTree(options)
+                                                                ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/prepareTree.py", line 11, in prepareTree
+    reestimate_backbone(options)
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/reestimateBackbone.py", line 18, in reestimate_backbone
+    orig_branch_tree = ts.read_tree(options.tree_fp, schema='newick')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1806, in read_tree
+    return schema_to_function[schema.lower()](input)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1538, in read_tree_newick
+    raise RuntimeError(f"Failed to parse string as Newick: {ts}")
+RuntimeError: Failed to parse string as Newick: without_6.tree
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_6.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1529, in read_tree_newick
+    while parse_label or ts[i] not in {':', ',', ';', ')', '['}:
+                         ~~^^^
+IndexError: string index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/executables/run_apples.py", line 38, in <module>
+    first_read_tree, name_to_node_map, extended_newick_string = prepareTree(options)
+                                                                ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/prepareTree.py", line 11, in prepareTree
+    reestimate_backbone(options)
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/reestimateBackbone.py", line 18, in reestimate_backbone
+    orig_branch_tree = ts.read_tree(options.tree_fp, schema='newick')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1806, in read_tree
+    return schema_to_function[schema.lower()](input)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1538, in read_tree_newick
+    raise RuntimeError(f"Failed to parse string as Newick: {ts}")
+RuntimeError: Failed to parse string as Newick: without_7.tree
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_7.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1529, in read_tree_newick
+    while parse_label or ts[i] not in {':', ',', ';', ')', '['}:
+                         ~~^^^
+IndexError: string index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/executables/run_apples.py", line 38, in <module>
+    first_read_tree, name_to_node_map, extended_newick_string = prepareTree(options)
+                                                                ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/prepareTree.py", line 11, in prepareTree
+    reestimate_backbone(options)
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/reestimateBackbone.py", line 18, in reestimate_backbone
+    orig_branch_tree = ts.read_tree(options.tree_fp, schema='newick')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1806, in read_tree
+    return schema_to_function[schema.lower()](input)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1538, in read_tree_newick
+    raise RuntimeError(f"Failed to parse string as Newick: {ts}")
+RuntimeError: Failed to parse string as Newick: without_8.tree
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_8.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1529, in read_tree_newick
+    while parse_label or ts[i] not in {':', ',', ';', ')', '['}:
+                         ~~^^^
+IndexError: string index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/executables/run_apples.py", line 38, in <module>
+    first_read_tree, name_to_node_map, extended_newick_string = prepareTree(options)
+                                                                ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/prepareTree.py", line 11, in prepareTree
+    reestimate_backbone(options)
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/reestimateBackbone.py", line 18, in reestimate_backbone
+    orig_branch_tree = ts.read_tree(options.tree_fp, schema='newick')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1806, in read_tree
+    return schema_to_function[schema.lower()](input)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1538, in read_tree_newick
+    raise RuntimeError(f"Failed to parse string as Newick: {ts}")
+RuntimeError: Failed to parse string as Newick: without_9.tree
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_9.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1529, in read_tree_newick
+    while parse_label or ts[i] not in {':', ',', ';', ')', '['}:
+                         ~~^^^
+IndexError: string index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/executables/run_apples.py", line 38, in <module>
+    first_read_tree, name_to_node_map, extended_newick_string = prepareTree(options)
+                                                                ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/prepareTree.py", line 11, in prepareTree
+    reestimate_backbone(options)
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/reestimateBackbone.py", line 18, in reestimate_backbone
+    orig_branch_tree = ts.read_tree(options.tree_fp, schema='newick')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1806, in read_tree
+    return schema_to_function[schema.lower()](input)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1538, in read_tree_newick
+    raise RuntimeError(f"Failed to parse string as Newick: {ts}")
+RuntimeError: Failed to parse string as Newick: without_10.tree
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_10.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1529, in read_tree_newick
+    while parse_label or ts[i] not in {':', ',', ';', ')', '['}:
+                         ~~^^^
+IndexError: string index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/executables/run_apples.py", line 38, in <module>
+    first_read_tree, name_to_node_map, extended_newick_string = prepareTree(options)
+                                                                ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/prepareTree.py", line 11, in prepareTree
+    reestimate_backbone(options)
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/reestimateBackbone.py", line 18, in reestimate_backbone
+    orig_branch_tree = ts.read_tree(options.tree_fp, schema='newick')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1806, in read_tree
+    return schema_to_function[schema.lower()](input)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1538, in read_tree_newick
+    raise RuntimeError(f"Failed to parse string as Newick: {ts}")
+RuntimeError: Failed to parse string as Newick: without_11.tree
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_11.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1529, in read_tree_newick
+    while parse_label or ts[i] not in {':', ',', ';', ')', '['}:
+                         ~~^^^
+IndexError: string index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/executables/run_apples.py", line 38, in <module>
+    first_read_tree, name_to_node_map, extended_newick_string = prepareTree(options)
+                                                                ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/prepareTree.py", line 11, in prepareTree
+    reestimate_backbone(options)
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/reestimateBackbone.py", line 18, in reestimate_backbone
+    orig_branch_tree = ts.read_tree(options.tree_fp, schema='newick')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1806, in read_tree
+    return schema_to_function[schema.lower()](input)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1538, in read_tree_newick
+    raise RuntimeError(f"Failed to parse string as Newick: {ts}")
+RuntimeError: Failed to parse string as Newick: without_12.tree
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_12.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1529, in read_tree_newick
+    while parse_label or ts[i] not in {':', ',', ';', ')', '['}:
+                         ~~^^^
+IndexError: string index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/executables/run_apples.py", line 38, in <module>
+    first_read_tree, name_to_node_map, extended_newick_string = prepareTree(options)
+                                                                ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/prepareTree.py", line 11, in prepareTree
+    reestimate_backbone(options)
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/reestimateBackbone.py", line 18, in reestimate_backbone
+    orig_branch_tree = ts.read_tree(options.tree_fp, schema='newick')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1806, in read_tree
+    return schema_to_function[schema.lower()](input)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1538, in read_tree_newick
+    raise RuntimeError(f"Failed to parse string as Newick: {ts}")
+RuntimeError: Failed to parse string as Newick: without_13.tree
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_13.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1529, in read_tree_newick
+    while parse_label or ts[i] not in {':', ',', ';', ')', '['}:
+                         ~~^^^
+IndexError: string index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/executables/run_apples.py", line 38, in <module>
+    first_read_tree, name_to_node_map, extended_newick_string = prepareTree(options)
+                                                                ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/prepareTree.py", line 11, in prepareTree
+    reestimate_backbone(options)
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/reestimateBackbone.py", line 18, in reestimate_backbone
+    orig_branch_tree = ts.read_tree(options.tree_fp, schema='newick')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1806, in read_tree
+    return schema_to_function[schema.lower()](input)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1538, in read_tree_newick
+    raise RuntimeError(f"Failed to parse string as Newick: {ts}")
+RuntimeError: Failed to parse string as Newick: without_14.tree
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_14.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1529, in read_tree_newick
+    while parse_label or ts[i] not in {':', ',', ';', ')', '['}:
+                         ~~^^^
+IndexError: string index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/executables/run_apples.py", line 38, in <module>
+    first_read_tree, name_to_node_map, extended_newick_string = prepareTree(options)
+                                                                ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/prepareTree.py", line 11, in prepareTree
+    reestimate_backbone(options)
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/reestimateBackbone.py", line 18, in reestimate_backbone
+    orig_branch_tree = ts.read_tree(options.tree_fp, schema='newick')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1806, in read_tree
+    return schema_to_function[schema.lower()](input)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1538, in read_tree_newick
+    raise RuntimeError(f"Failed to parse string as Newick: {ts}")
+RuntimeError: Failed to parse string as Newick: without_15.tree
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_15.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1529, in read_tree_newick
+    while parse_label or ts[i] not in {':', ',', ';', ')', '['}:
+                         ~~^^^
+IndexError: string index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/executables/run_apples.py", line 38, in <module>
+    first_read_tree, name_to_node_map, extended_newick_string = prepareTree(options)
+                                                                ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/prepareTree.py", line 11, in prepareTree
+    reestimate_backbone(options)
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/reestimateBackbone.py", line 18, in reestimate_backbone
+    orig_branch_tree = ts.read_tree(options.tree_fp, schema='newick')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1806, in read_tree
+    return schema_to_function[schema.lower()](input)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1538, in read_tree_newick
+    raise RuntimeError(f"Failed to parse string as Newick: {ts}")
+RuntimeError: Failed to parse string as Newick: without_16.tree
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_16.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1529, in read_tree_newick
+    while parse_label or ts[i] not in {':', ',', ';', ')', '['}:
+                         ~~^^^
+IndexError: string index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/executables/run_apples.py", line 38, in <module>
+    first_read_tree, name_to_node_map, extended_newick_string = prepareTree(options)
+                                                                ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/prepareTree.py", line 11, in prepareTree
+    reestimate_backbone(options)
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/reestimateBackbone.py", line 18, in reestimate_backbone
+    orig_branch_tree = ts.read_tree(options.tree_fp, schema='newick')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1806, in read_tree
+    return schema_to_function[schema.lower()](input)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1538, in read_tree_newick
+    raise RuntimeError(f"Failed to parse string as Newick: {ts}")
+RuntimeError: Failed to parse string as Newick: without_17.tree
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_17.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1529, in read_tree_newick
+    while parse_label or ts[i] not in {':', ',', ';', ')', '['}:
+                         ~~^^^
+IndexError: string index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/executables/run_apples.py", line 38, in <module>
+    first_read_tree, name_to_node_map, extended_newick_string = prepareTree(options)
+                                                                ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/prepareTree.py", line 11, in prepareTree
+    reestimate_backbone(options)
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/reestimateBackbone.py", line 18, in reestimate_backbone
+    orig_branch_tree = ts.read_tree(options.tree_fp, schema='newick')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1806, in read_tree
+    return schema_to_function[schema.lower()](input)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1538, in read_tree_newick
+    raise RuntimeError(f"Failed to parse string as Newick: {ts}")
+RuntimeError: Failed to parse string as Newick: without_18.tree
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_18.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1529, in read_tree_newick
+    while parse_label or ts[i] not in {':', ',', ';', ')', '['}:
+                         ~~^^^
+IndexError: string index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/executables/run_apples.py", line 38, in <module>
+    first_read_tree, name_to_node_map, extended_newick_string = prepareTree(options)
+                                                                ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/prepareTree.py", line 11, in prepareTree
+    reestimate_backbone(options)
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/reestimateBackbone.py", line 18, in reestimate_backbone
+    orig_branch_tree = ts.read_tree(options.tree_fp, schema='newick')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1806, in read_tree
+    return schema_to_function[schema.lower()](input)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1538, in read_tree_newick
+    raise RuntimeError(f"Failed to parse string as Newick: {ts}")
+RuntimeError: Failed to parse string as Newick: without_19.tree
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_19.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1529, in read_tree_newick
+    while parse_label or ts[i] not in {':', ',', ';', ')', '['}:
+                         ~~^^^
+IndexError: string index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/executables/run_apples.py", line 38, in <module>
+    first_read_tree, name_to_node_map, extended_newick_string = prepareTree(options)
+                                                                ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/prepareTree.py", line 11, in prepareTree
+    reestimate_backbone(options)
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/reestimateBackbone.py", line 18, in reestimate_backbone
+    orig_branch_tree = ts.read_tree(options.tree_fp, schema='newick')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1806, in read_tree
+    return schema_to_function[schema.lower()](input)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1538, in read_tree_newick
+    raise RuntimeError(f"Failed to parse string as Newick: {ts}")
+RuntimeError: Failed to parse string as Newick: without_20.tree
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_20.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1529, in read_tree_newick
+    while parse_label or ts[i] not in {':', ',', ';', ')', '['}:
+                         ~~^^^
+IndexError: string index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/executables/run_apples.py", line 38, in <module>
+    first_read_tree, name_to_node_map, extended_newick_string = prepareTree(options)
+                                                                ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/prepareTree.py", line 11, in prepareTree
+    reestimate_backbone(options)
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/reestimateBackbone.py", line 18, in reestimate_backbone
+    orig_branch_tree = ts.read_tree(options.tree_fp, schema='newick')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1806, in read_tree
+    return schema_to_function[schema.lower()](input)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1538, in read_tree_newick
+    raise RuntimeError(f"Failed to parse string as Newick: {ts}")
+RuntimeError: Failed to parse string as Newick: without_21.tree
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_21.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1529, in read_tree_newick
+    while parse_label or ts[i] not in {':', ',', ';', ')', '['}:
+                         ~~^^^
+IndexError: string index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/executables/run_apples.py", line 38, in <module>
+    first_read_tree, name_to_node_map, extended_newick_string = prepareTree(options)
+                                                                ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/prepareTree.py", line 11, in prepareTree
+    reestimate_backbone(options)
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/reestimateBackbone.py", line 18, in reestimate_backbone
+    orig_branch_tree = ts.read_tree(options.tree_fp, schema='newick')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1806, in read_tree
+    return schema_to_function[schema.lower()](input)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1538, in read_tree_newick
+    raise RuntimeError(f"Failed to parse string as Newick: {ts}")
+RuntimeError: Failed to parse string as Newick: without_22.tree
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_22.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1529, in read_tree_newick
+    while parse_label or ts[i] not in {':', ',', ';', ')', '['}:
+                         ~~^^^
+IndexError: string index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/executables/run_apples.py", line 38, in <module>
+    first_read_tree, name_to_node_map, extended_newick_string = prepareTree(options)
+                                                                ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/prepareTree.py", line 11, in prepareTree
+    reestimate_backbone(options)
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/reestimateBackbone.py", line 18, in reestimate_backbone
+    orig_branch_tree = ts.read_tree(options.tree_fp, schema='newick')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1806, in read_tree
+    return schema_to_function[schema.lower()](input)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1538, in read_tree_newick
+    raise RuntimeError(f"Failed to parse string as Newick: {ts}")
+RuntimeError: Failed to parse string as Newick: without_23.tree
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_23.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1529, in read_tree_newick
+    while parse_label or ts[i] not in {':', ',', ';', ')', '['}:
+                         ~~^^^
+IndexError: string index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/executables/run_apples.py", line 38, in <module>
+    first_read_tree, name_to_node_map, extended_newick_string = prepareTree(options)
+                                                                ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/prepareTree.py", line 11, in prepareTree
+    reestimate_backbone(options)
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/reestimateBackbone.py", line 18, in reestimate_backbone
+    orig_branch_tree = ts.read_tree(options.tree_fp, schema='newick')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1806, in read_tree
+    return schema_to_function[schema.lower()](input)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1538, in read_tree_newick
+    raise RuntimeError(f"Failed to parse string as Newick: {ts}")
+RuntimeError: Failed to parse string as Newick: without_24.tree
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_24.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1529, in read_tree_newick
+    while parse_label or ts[i] not in {':', ',', ';', ')', '['}:
+                         ~~^^^
+IndexError: string index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/executables/run_apples.py", line 38, in <module>
+    first_read_tree, name_to_node_map, extended_newick_string = prepareTree(options)
+                                                                ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/prepareTree.py", line 11, in prepareTree
+    reestimate_backbone(options)
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/reestimateBackbone.py", line 18, in reestimate_backbone
+    orig_branch_tree = ts.read_tree(options.tree_fp, schema='newick')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1806, in read_tree
+    return schema_to_function[schema.lower()](input)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1538, in read_tree_newick
+    raise RuntimeError(f"Failed to parse string as Newick: {ts}")
+RuntimeError: Failed to parse string as Newick: without_25.tree
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_25.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1529, in read_tree_newick
+    while parse_label or ts[i] not in {':', ',', ';', ')', '['}:
+                         ~~^^^
+IndexError: string index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/executables/run_apples.py", line 38, in <module>
+    first_read_tree, name_to_node_map, extended_newick_string = prepareTree(options)
+                                                                ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/prepareTree.py", line 11, in prepareTree
+    reestimate_backbone(options)
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/reestimateBackbone.py", line 18, in reestimate_backbone
+    orig_branch_tree = ts.read_tree(options.tree_fp, schema='newick')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1806, in read_tree
+    return schema_to_function[schema.lower()](input)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1538, in read_tree_newick
+    raise RuntimeError(f"Failed to parse string as Newick: {ts}")
+RuntimeError: Failed to parse string as Newick: without_26.tree
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_26.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1529, in read_tree_newick
+    while parse_label or ts[i] not in {':', ',', ';', ')', '['}:
+                         ~~^^^
+IndexError: string index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/executables/run_apples.py", line 38, in <module>
+    first_read_tree, name_to_node_map, extended_newick_string = prepareTree(options)
+                                                                ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/prepareTree.py", line 11, in prepareTree
+    reestimate_backbone(options)
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/apples/reestimateBackbone.py", line 18, in reestimate_backbone
+    orig_branch_tree = ts.read_tree(options.tree_fp, schema='newick')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1806, in read_tree
+    return schema_to_function[schema.lower()](input)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/alaminmd/.local/lib/python3.11/site-packages/treeswift/Tree.py", line 1538, in read_tree_newick
+    raise RuntimeError(f"Failed to parse string as Newick: {ts}")
+RuntimeError: Failed to parse string as Newick: without_27.tree
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_27.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+slurmstepd: error: *** JOB 64353099 ON skl-134 CANCELLED AT 2025-11-19T06:21:43 ***

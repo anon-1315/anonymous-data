@@ -1,0 +1,14 @@
+rm: cannot remove 'all_divs.txt': No such file or directory
+Successfully removed taxon '51'.
+Successfully removed taxon '51'.
+Successfully removed taxon '51'.
+Successfully removed taxon '51'.
+Successfully removed taxon '51'.
+Successfully removed taxon '51'.
+Successfully removed taxon '51'.
+Successfully removed taxon '51'.
+Successfully removed taxon '51'.
+Successfully removed taxon '51'.
+Mean: 0.275127977695906
+Standard Error: 0.005167306385888224
+slurmstepd: error: Timeout waiting for /sys/fs/cgroup/system.slice/slurmstepd.scope/job_65487564/step_batch/slurm/cgroup.events to become empty.

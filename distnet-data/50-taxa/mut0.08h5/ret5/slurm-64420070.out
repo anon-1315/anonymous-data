@@ -1,0 +1,890 @@
+Successfully removed taxon '51'.
+
+WARNING: The number of threads is currently set to 0
+You can specify the number of threads to run via -T numberOfThreads
+NumberOfThreads must be set to an integer value greater than 1
+
+RAxML, will now set the number of threads automatically to 2 !
+
+
+RAxML can't, parse the alignment file as phylip file 
+it will now try to parse it as FASTA file
+
+IMPORTANT WARNING: Alignment column 714 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 715 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 900 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 901 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 902 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 903 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 904 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 905 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 906 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 907 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 908 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 909 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 910 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 911 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 912 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 913 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 914 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 915 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 916 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 917 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 918 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 919 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 920 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 921 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 922 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 923 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 1939 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 2269 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 2358 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 2359 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 2360 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 2361 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 2362 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 2926 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 3808 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 3864 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 3865 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 3866 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 3910 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 3911 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 3912 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 3913 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 3914 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 3915 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 3916 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 3917 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 3918 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 3919 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 3920 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 3921 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 3922 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 3923 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 3924 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4029 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4030 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4031 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4032 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4033 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4034 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4035 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4036 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4037 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4038 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4039 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4040 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4041 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4042 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4043 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4044 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4045 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4046 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4047 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4048 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4049 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4050 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4051 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4052 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4053 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4054 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4055 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4056 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4057 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4058 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4059 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4533 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4534 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4535 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4536 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4537 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4538 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4539 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4540 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4541 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4542 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4543 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4544 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4545 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4546 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4547 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4548 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4549 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4550 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5791 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5792 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5793 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5794 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5795 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5796 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5797 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5798 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5799 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5800 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5801 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5802 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5803 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5804 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5805 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5806 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5807 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5808 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5809 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5810 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5811 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5812 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5813 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5820 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5821 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5822 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5823 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5824 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5825 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5826 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5827 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5828 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5829 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5830 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5831 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5832 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5833 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5834 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5835 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5836 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5837 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5838 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5839 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5840 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5841 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5842 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 5843 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6246 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6365 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6366 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6367 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6368 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6369 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6370 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6371 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6372 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6373 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6374 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6375 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6376 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6377 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6378 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6379 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6380 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6381 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6382 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6383 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6384 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6385 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6386 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6387 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6388 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6389 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6390 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6391 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6392 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6393 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6394 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6395 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6396 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7274 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7275 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7276 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7277 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7278 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7279 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7280 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7281 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7282 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7283 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7284 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7285 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7286 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7287 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7288 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7289 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7290 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7291 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7292 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7293 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7294 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7295 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7296 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7297 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7298 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7299 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7300 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7301 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7302 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7303 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7304 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7305 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7306 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7307 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7308 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7309 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7310 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7311 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7332 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7333 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7334 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7335 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7336 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7337 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7338 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7339 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7340 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7341 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7342 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7343 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7344 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7345 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7346 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7347 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7348 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7349 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7350 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7351 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7352 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7353 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8158 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8159 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8160 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8161 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8162 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8163 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8164 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8165 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8166 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8167 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8168 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8169 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8170 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8171 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8172 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8173 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8174 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8175 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8176 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8177 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8178 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8179 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8180 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8181 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8182 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8183 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8184 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8185 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8186 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8187 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8188 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8189 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8190 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8191 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8192 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8193 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8194 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8195 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8196 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8197 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8198 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8199 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8694 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 9473 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 9474 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 9475 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 9476 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 9477 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 9478 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 9479 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 9480 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 9481 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 9482 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11468 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11469 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11470 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11653 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11654 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11655 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11656 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11657 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11658 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11659 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11660 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11661 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11662 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11663 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11664 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11665 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11666 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11667 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11668 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11669 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11670 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11671 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11672 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11673 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11674 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11675 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11676 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11677 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11678 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11679 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11680 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11681 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11682 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11683 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11684 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11685 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11686 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11687 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11688 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11689 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 11690 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12434 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12772 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12773 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12774 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12775 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12776 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12777 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12778 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12779 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12792 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12793 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12794 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12795 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12796 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12797 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12798 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12799 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12800 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12801 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12802 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12803 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12804 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12805 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12806 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12807 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12808 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12809 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12810 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12811 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12812 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12813 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12814 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12815 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12816 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12817 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12818 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12819 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12820 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12821 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12822 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12823 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12824 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12825 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12826 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12827 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12828 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12829 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12830 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12831 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12832 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12833 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12876 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12877 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 13030 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 13031 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 13172 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 13529 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 14375 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 14376 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 14476 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 14477 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 14478 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 14479 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 14480 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 14481 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 14482 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 14483 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 14484 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 15084 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 15085 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 15086 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 15828 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 15829 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 15960 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 15961 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 15962 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 15963 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 15964 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 15965 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 15966 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 16343 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 16344 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 16345 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 16346 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 16347 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 16907 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 16908 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 16909 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 16910 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18105 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18189 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18570 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18594 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18671 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18721 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18790 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18791 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18792 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18793 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18794 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 19239 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 19385 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 19386 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 19387 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 19388 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 19389 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 19390 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 19391 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 19392 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 19393 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20185 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20186 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20187 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20188 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20189 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20190 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20191 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20192 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20193 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20499 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20500 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20501 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20502 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20503 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20504 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20505 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20506 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20507 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20508 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20509 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20510 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20511 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20512 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20513 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20514 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20515 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20516 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20517 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20518 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20519 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20520 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20521 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20522 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20523 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20524 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20525 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20526 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20527 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20528 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20529 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20530 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20531 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20532 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20533 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 20566 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21063 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21064 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21065 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21066 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21067 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21094 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21095 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21096 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21097 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21098 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21099 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21100 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21318 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21319 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21320 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21421 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21422 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21423 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21424 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21425 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21426 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21427 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21428 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21429 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21430 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21488 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21489 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21938 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21939 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21940 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21941 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21942 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21943 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21944 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21945 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21946 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21947 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21948 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21949 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21950 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21951 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21952 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21953 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21954 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21955 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21956 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21957 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21958 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 21959 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 22554 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 22555 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 22556 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 22575 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 22576 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 22577 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 22578 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 22579 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 22580 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 22581 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 22582 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23245 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23246 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23247 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23248 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23249 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23250 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23251 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23398 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23399 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23400 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23401 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23402 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23403 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23404 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23405 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23406 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23407 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23408 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23409 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23410 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23411 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23412 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23469 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23470 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23471 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23472 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23473 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23474 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23475 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23476 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23477 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23478 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23479 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23480 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23481 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 23482 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 24255 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 24534 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 24796 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 24797 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 24798 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 24799 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 24884 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 24885 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 24886 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 24887 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 24989 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 24990 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 24991 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 24992 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 24993 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 24994 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 24995 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 24996 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 24997 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 24998 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 24999 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 25000 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 25001 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 25002 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 25003 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 25004 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 25005 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 25006 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 25203 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 25204 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 25205 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 25206 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 25207 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 25502 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 25503 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 25504 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 25505 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 25506 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 25507 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 25508 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 25509 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 25510 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 26563 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 26564 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 26565 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 26748 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 26749 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 26963 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27172 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27199 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27200 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27201 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27202 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27203 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27204 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27205 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27206 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27207 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27208 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27209 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27210 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27211 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27212 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27213 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27214 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27215 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27216 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27217 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27218 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27219 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27220 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27221 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27222 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27223 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27224 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27225 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27226 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27343 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27344 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27659 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27790 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27791 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27792 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 27793 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28198 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28199 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28200 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28201 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28708 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28966 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28967 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28968 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28969 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28970 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28971 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28972 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28973 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28974 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28975 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28976 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28977 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 28978 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 29291 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 29375 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 29376 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 29377 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 29378 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 29379 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 29380 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 29381 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 29382 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 29383 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 29384 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 29385 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 29386 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 29387 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 29388 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 29389 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 29390 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 29391 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 29392 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 29393 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 29394 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 29395 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 29396 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 29397 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 29398 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 29855 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 29856 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 30040 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 31026 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 31027 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 31028 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 31029 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 31564 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 31607 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32545 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32546 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32547 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32548 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32549 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32550 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32551 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32552 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32553 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32554 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32555 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32556 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32557 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32558 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32559 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32560 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32561 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32562 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32563 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32564 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32565 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32566 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32567 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32568 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32569 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32570 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32571 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32572 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32573 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32574 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32575 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32683 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32698 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32699 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32700 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 32701 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 33151 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 33483 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 33484 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 33485 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 33486 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 33487 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 33488 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 33489 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 33490 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 33491 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 33492 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 33493 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 33494 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 33495 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 33496 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 33497 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 33498 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 33499 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 33500 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 33501 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 33502 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 33503 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 33504 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 33505 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 33506 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 33790 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 34666 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 34667 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 34668 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 34669 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 34670 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 34671 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 34672 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 34673 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 34674 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 34675 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 34676 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 34677 contains only undetermined values which will be treated as missing data
+
+IMPORTANT WARNING
+Found 797 columns that contain only undetermined values which will be treated as missing data.
+Normally these columns should be excluded from the analysis.
+
+An alignment file with undetermined columns removed has already
+been printed to file aln.fa.reduced
+
+
+Using BFGS method to optimize GTR rate parameters, to disable this specify "--no-bfgs" 
+
+
+Alignment has 797 completely undetermined sites that will be automatically removed from the input data
+
+
+This is the RAxML Master Pthread
+
+This is RAxML Worker Pthread Number: 1
+
+
+This is RAxML version 8.2.12 released by Alexandros Stamatakis on May 2018.
+
+With greatly appreciated code contributions by:
+Andre Aberer      (HITS)
+Simon Berger      (HITS)
+Alexey Kozlov     (HITS)
+Kassian Kobert    (HITS)
+David Dao         (KIT and HITS)
+Sarah Lutteropp   (KIT and HITS)
+Nick Pattengale   (Sandia)
+Wayne Pfeiffer    (SDSC)
+Akifumi S. Tanabe (NRIFS)
+Charlie Taylor    (UF)
+
+
+Alignment has 28123 distinct alignment patterns
+
+Proportion of gaps and completely undetermined characters in this alignment: 14.72%
+
+RAxML rapid hill-climbing mode
+
+Using 1 distinct models/data partitions with joint branch length optimization
+
+
+Executing 1 inferences on the original alignment using 1 distinct randomized MP trees
+
+All free model parameters will be estimated by RAxML
+GAMMA model of rate heterogeneity, ML estimate of alpha-parameter
+
+GAMMA Model parameters will be estimated up to an accuracy of 0.1000000000 Log Likelihood units
+
+Partition: 0
+Alignment Patterns: 28123
+Name: No Name Provided
+DataType: DNA
+Substitution Matrix: GTR
+
+
+
+
+RAxML was called as follows:
+
+raxmlHPC -s aln.fa -n ref_rax -p 88 -m GTRGAMMA 
+
+
+Partition: 0 with name: No Name Provided
+Base frequencies: 0.303 0.190 0.196 0.311 
+
+
+WARNING the alpha parameter with a value of 12.960801 estimated by RAxML for partition number 0 with the name "No Name Provided"
+is larger than 10.000000. You should do a model test and confirm that you actually need to incorporate a model of rate heterogeneity!
+You can run inferences with a plain substitution model (without rate heterogeneity) by specifyng the CAT model and the "-V" option!
+
+
+WARNING the alpha parameter with a value of 12.984408 estimated by RAxML for partition number 0 with the name "No Name Provided"
+is larger than 10.000000. You should do a model test and confirm that you actually need to incorporate a model of rate heterogeneity!
+You can run inferences with a plain substitution model (without rate heterogeneity) by specifyng the CAT model and the "-V" option!
+
+
+WARNING the alpha parameter with a value of 12.985194 estimated by RAxML for partition number 0 with the name "No Name Provided"
+slurmstepd: error: *** JOB 64420070 ON amr-166 CANCELLED AT 2025-11-20T12:07:48 ***

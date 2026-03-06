@@ -1,0 +1,679 @@
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 99507 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_1.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 99529 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_2.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 99556 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_3.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 99574 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_4.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 99590 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_5.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 99606 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_6.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 99622 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_7.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 99638 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_8.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 99654 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_9.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 99670 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_10.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 99686 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_11.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 99702 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_12.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 99726 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_13.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 99743 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_14.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 99759 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_15.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 99775 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_16.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 99791 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_17.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 99807 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_18.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 99823 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_19.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 99839 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_20.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 99855 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_21.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 99871 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_22.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 99888 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_23.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 99904 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_24.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 99920 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_25.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 99936 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_26.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 99955 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_27.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 99971 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_28.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 99987 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_29.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 100003 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_30.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 100019 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_31.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 100035 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_32.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 100051 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_33.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 100071 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_34.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 100087 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_35.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 100103 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_36.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 100119 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_37.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 100135 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_38.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 100151 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_39.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 100167 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_40.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 100183 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_41.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+/var/lib/slurmd/job64353093/slurm_script: line 41: 100199 Illegal instruction     (core dumped) run_apples.py -q ${i}.fa -s ref.fa -t without_${i}.tree -o placement_apple.jplace
+Traceback (most recent call last):
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 39, in <module>
+    main()
+  File "/mnt/home/alaminmd/research/scripts/extract_tree_from_jplace.py", line 15, in main
+    with open(args.jplace_file, "r") as infile:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'placement_apple.jplace'
+rm: cannot remove 'without_42.tree': No such file or directory
+rm: cannot remove 'placement_apple.jplace': No such file or directory
+Error in file(file, "r") : cannot open the connection
+Calls: read.tree -> scan -> file
+In addition: Warning message:
+In file(file, "r") :
+  cannot open file 'reference_rax_me.tree': No such file or directory
+Execution halted
+slurmstepd: error: *** JOB 64353093 ON amr-000 CANCELLED AT 2025-11-19T06:21:21 ***
